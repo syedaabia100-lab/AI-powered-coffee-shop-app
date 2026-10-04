@@ -1,0 +1,702 @@
+[
+  {
+    "id": "1",
+    "name": "Caffe Mocha",
+    "type": "Deep Foam",
+    "price": 1350,
+    "rating": 4.8,
+    "reviews": 230,
+    "category": "Hot Coffee",
+    "image": "https://images.unsplash.com/photo-1749104953222-9d6ed76e4bf0?w=300&h=300&fit=crop&auto=format&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": "2",
+    "name": "Flat White",
+    "type": "Espresso",
+    "price": 1050,
+    "rating": 4.8,
+    "reviews": 230,
+    "category": "Hot Coffee",
+    "image": "https://plus.unsplash.com/premium_photo-1664970900098-2676029e6a99?w=300&h=300&fit=crop&auto=format&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": "3",
+    "name": "Cappuccino",
+    "type": "Steamed Milk",
+    "price": 1250,
+    "rating": 4.7,
+    "reviews": 180,
+    "category": "Hot Coffee",
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=300&h=300&fit=crop&auto=format&q=60"
+  },
+  {
+    "id": "4",
+    "name": "Americano",
+    "type": "Black Coffee",
+    "price": 950,
+    "rating": 4.6,
+    "reviews": 150,
+    "category": "Hot Coffee",
+    "image": "https://images.unsplash.com/photo-1655933143757-cb624d6ba031?w=300&h=300&fit=crop&auto=format&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": "5",
+    "name": "Espresso",
+    "type": "Single Shot",
+    "price": 750,
+    "rating": 4.5,
+    "reviews": 120,
+    "category": "Hot Coffee",
+    "image": "https://images.unsplash.com/photo-1610889556528-9a770e32642f?w=300&h=300&fit=crop&auto=format&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": "6",
+    "name": "Macchiato",
+    "type": "Caramel",
+    "price": 1450,
+    "rating": 4.9,
+    "reviews": 310,
+    "category": "Macchiato",
+    "image": "https://images.unsplash.com/photo-1722214286806-153783e6ce90?w=300&h=300&fit=crop&auto=format&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": "7",
+    "name": "Iced Latte",
+    "type": "Cold Brew",
+    "price": 1200,
+    "rating": 4.7,
+    "reviews": 195,
+    "category": "Cold Coffee",
+    "image": "https://images.unsplash.com/photo-1578314674380-1fafbe9e3530?w=300&h=300&fit=crop&auto=format&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": "8",
+    "name": "Frappuccino",
+    "type": "Blended",
+    "price": 1550,
+    "rating": 4.8,
+    "reviews": 280,
+    "category": "Cold Coffee",
+    "image": "https://plus.unsplash.com/premium_photo-1663853490794-abce4ea7e3db?w=300&h=300&fit=crop&auto=format&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": "9",
+    "name": "Cold Brew",
+    "type": "Black",
+    "price": 1100,
+    "rating": 4.6,
+    "reviews": 165,
+    "category": "Cold Coffee",
+    "image": "https://images.unsplash.com/photo-1625021658694-dcbfc4d0fc33?w=300&h=300&fit=crop&auto=format&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": "10",
+    "name": "Vanilla Latte",
+    "type": "Flavored",
+    "price": 1350,
+    "rating": 4.7,
+    "reviews": 220,
+    "category": "Latte",
+    "image": "https://plus.unsplash.com/premium_photo-1723759448747-1d174225e61f?w=300&h=300&fit=crop&auto=format&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": "11",
+    "name": "Caramel Latte",
+    "type": "Sweet",
+    "price": 1400,
+    "rating": 4.8,
+    "reviews": 250,
+    "category": "Latte",
+    "image": "https://i.pinimg.com/736x/d6/b6/90/d6b690846428f05ce46e6161a8c17800.jpg"
+  },
+  {
+    "id": "12",
+    "name": "Hazelnut Latte",
+    "type": "Nutty",
+    "price": 1380,
+    "rating": 4.6,
+    "reviews": 190,
+    "category": "Latte",
+    "image": "https://images.unsplash.com/photo-1633040244595-19a2f7b24512?w=300&h=300&fit=crop&auto=format&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": "13",
+    "name": "Croissant",
+    "type": "Buttery",
+    "price": 450,
+    "rating": 4.5,
+    "reviews": 85,
+    "category": "Pastries",
+    "image": "https://i.pinimg.com/736x/71/4d/8f/714d8f3f3643645ca36828d4fe6c9312.jpg"
+  },
+  {
+    "id": "14",
+    "name": "Blueberry Muffin",
+    "type": "Fresh",
+    "price": 550,
+    "rating": 4.6,
+    "reviews": 95,
+    "category": "Pastries",
+    "image": "https://plus.unsplash.com/premium_photo-1711684803646-27c1a0fed58b?w=300&h=300&fit=crop&auto=format&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": "15",
+    "name": "Chocolate Cake",
+    "type": "Rich",
+    "price": 750,
+    "rating": 4.9,
+    "reviews": 150,
+    "category": "Pastries",
+    "image": "https://i.pinimg.com/736x/3d/d0/92/3dd0925c9d2c906f2a50b5528314542f.jpg"
+  },
+  {
+    "id": "16",
+    "name": "Cinnamon Roll",
+    "type": "Sweet",
+    "price": 480,
+    "rating": 4.7,
+    "reviews": 110,
+    "category": "Pastries",
+    "image": "https://plus.unsplash.com/premium_photo-1675871810408-db7e4e51b740?w=300&h=300&fit=crop&auto=format&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": "17",
+    "name": "Apple Danish",
+    "type": "Fruity",
+    "price": 520,
+    "rating": 4.6,
+    "reviews": 95,
+    "category": "Pastries",
+    "image": "https://images.unsplash.com/photo-1720144504911-343eaffb2583?w=300&h=300&fit=crop&auto=format&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": "18",
+    "name": "Cheesecake",
+    "type": "Creamy",
+    "price": 680,
+    "rating": 4.8,
+    "reviews": 125,
+    "category": "Pastries",
+    "image": "https://images.unsplash.com/photo-1524351199678-941a58a3df50?w=300&h=300&fit=crop&auto=format&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": "19",
+    "name": "Tiramisu",
+    "type": "Coffee",
+    "price": 720,
+    "rating": 4.9,
+    "reviews": 140,
+    "category": "Pastries",
+    "image": "https://images.unsplash.com/photo-1568627175730-73d05bd69ca9?w=300&h=300&fit=crop&auto=format&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": "20",
+    "name": "Brownie",
+    "type": "Chocolate",
+    "price": 420,
+    "rating": 4.7,
+    "reviews": 105,
+    "category": "Pastries",
+    "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=400&h=400&fit=crop"
+  },
+  {
+    "id": "21",
+    "name": "Scone",
+    "type": "Traditional",
+    "price": 380,
+    "rating": 4.5,
+    "reviews": 80,
+    "category": "Pastries",
+    "image": "https://images.unsplash.com/photo-1589114471223-dec0d8d572c6?w=300&h=300&fit=crop&auto=format&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": "22",
+    "name": "Donut",
+    "type": "Glazed",
+    "price": 350,
+    "rating": 4.6,
+    "reviews": 90,
+    "category": "Pastries",
+    "image": "https://i.pinimg.com/736x/2f/5b/1e/2f5b1e499c4f23a11b2ed1e446d9a856.jpg"
+  },
+  {
+    "id": "23",
+    "name": "Eclair",
+    "type": "French",
+    "price": 580,
+    "rating": 4.8,
+    "reviews": 115,
+    "category": "Pastries",
+    "image": "https://images.unsplash.com/photo-1582217308209-2207886c55bd?w=300&h=300&fit=crop&auto=format&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": "24",
+    "name": "Muffin",
+    "type": "Classic",
+    "price": 320,
+    "rating": 4.4,
+    "reviews": 75,
+    "category": "Pastries",
+    "image": "https://images.unsplash.com/photo-1556838729-330d7a30594d?w=300&h=300&fit=crop&auto=format&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": "25",
+    "name": "Biscotti",
+    "type": "Italian",
+    "price": 280,
+    "rating": 4.3,
+    "reviews": 65,
+    "category": "Pastries",
+    "image": "https://i.pinimg.com/736x/2c/b0/5e/2cb05edebe680f034d19e197c1f3aee9.jpg"
+  },
+  {
+    "id": "26",
+    "name": "Macaron",
+    "type": "French",
+    "price": 450,
+    "rating": 4.9,
+    "reviews": 130,
+    "category": "Pastries",
+    "image": "https://images.unsplash.com/photo-1569864358642-9d1684040f43?w=400&h=400&fit=crop"
+  },
+  {
+    "id": "27",
+    "name": "Cupcake",
+    "type": "Vanilla",
+    "price": 380,
+    "rating": 4.6,
+    "reviews": 85,
+    "category": "Pastries",
+    "image": "https://i.pinimg.com/736x/1c/b1/d3/1cb1d3098ad0fe932e1a8f93cdb99ed4.jpg"
+  },
+  {
+    "id": "28",
+    "name": "Cookie",
+    "type": "Chocolate Chip",
+    "price": 250,
+    "rating": 4.5,
+    "reviews": 70,
+    "category": "Pastries",
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400&h=400&fit=crop"
+  },
+  {
+    "id": "29",
+    "name": "Bread Pudding",
+    "type": "Warm",
+    "price": 420,
+    "rating": 4.7,
+    "reviews": 95,
+    "category": "Pastries",
+    "image": "https://images.unsplash.com/photo-1626256139204-8b4c568dd71b?w=300&h=300&fit=crop&auto=format&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8YnJlYWQlMjBwdWRkaW5nfGVufDB8fDB8fHww"
+  },
+  {
+    "id": "30",
+    "name": "Fruit Tart",
+    "type": "Fresh",
+    "price": 520,
+    "rating": 4.8,
+    "reviews": 110,
+    "category": "Pastries",
+    "image": "https://i.pinimg.com/736x/04/1d/cb/041dcb801a04110e9ebff6ac65339234.jpg"
+  },
+  {
+    "id": "31",
+    "name": "Panna Cotta",
+    "type": "Italian",
+    "price": 480,
+    "rating": 4.6,
+    "reviews": 85,
+    "category": "Pastries",
+    "image": "https://plus.unsplash.com/premium_photo-1713913281148-1098c675ff3a?q=60&w=688&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": "32",
+    "name": "Creme Brulee",
+    "type": "French",
+    "price": 550,
+    "rating": 4.9,
+    "reviews": 120,
+    "category": "Pastries",
+    "image": "https://plus.unsplash.com/premium_photo-1713840472081-5ee6c5b63536?q=80&w=300&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": "33",
+    "name": "Chocolate Mousse",
+    "type": "Rich",
+    "price": 480,
+    "rating": 4.7,
+    "reviews": 100,
+    "category": "Pastries",
+    "image": "https://i.pinimg.com/736x/35/37/b2/3537b21616a80935521ec7285424a4c6.jpg"
+  },
+  {
+    "id": "34",
+    "name": "Lemon Tart",
+    "type": "Citrus",
+    "price": 450,
+    "rating": 4.6,
+    "reviews": 90,
+    "category": "Pastries",
+    "image": "https://plus.unsplash.com/premium_photo-1722013242789-46b0c6cc7321?q=60&w=300&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": "35",
+    "name": "Apple Pie",
+    "type": "Classic",
+    "price": 380,
+    "rating": 4.5,
+    "reviews": 80,
+    "category": "Pastries",
+    "image": "https://i.pinimg.com/736x/c1/70/1f/c1701fb98854426eb008f81c40783dc3.jpg"
+  },
+  {
+    "id": "36",
+    "name": "Key Lime Pie",
+    "type": "Tart",
+    "price": 420,
+    "rating": 4.7,
+    "reviews": 95,
+    "category": "Pastries",
+    "image": "https://images.unsplash.com/photo-1502307837336-d59cca9408a9?q=60&w=300&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": "37",
+    "name": "Pecan Pie",
+    "type": "Nutty",
+    "price": 450,
+    "rating": 4.6,
+    "reviews": 85,
+    "category": "Pastries",
+    "image": "https://i.pinimg.com/736x/4e/07/db/4e07db22c1f78e486cf0a7fdfae87238.jpg"
+  },
+  {
+    "id": "38",
+    "name": "Chocolate Chip Cookie",
+    "type": "Classic",
+    "price": 280,
+    "rating": 4.4,
+    "reviews": 75,
+    "category": "Pastries",
+    "image": "https://images.unsplash.com/photo-1625876981820-be17a6807189?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGNob2NvbGF0ZSUyMGNoaXAlMjBjb29raWV8ZW58MHx8MHx8fDA%3D"
+  },
+  {
+    "id": "39",
+    "name": "Oatmeal Cookie",
+    "type": "Healthy",
+    "price": 260,
+    "rating": 4.3,
+    "reviews": 65,
+    "category": "Pastries",
+    "image": "https://i.pinimg.com/736x/75/f8/e6/75f8e66adc21fdda16fc7ae50d4a6378.jpg"
+  },
+  {
+    "id": "40",
+    "name": "Snickerdoodle",
+    "type": "Cinnamon",
+    "price": 290,
+    "rating": 4.5,
+    "reviews": 70,
+    "category": "Pastries",
+    "image": "https://images.unsplash.com/photo-1639694171537-250e3d924b6c?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8U25pY2tlcmRvb2RsZXxlbnwwfHwwfHx8MA%3D%3D"
+  },
+  {
+    "id": "41",
+    "name": "Gingerbread Cookie",
+    "type": "Spiced",
+    "price": 320,
+    "rating": 4.6,
+    "reviews": 80,
+    "category": "Pastries",
+    "image": "https://images.unsplash.com/photo-1610562275255-03b7fa0d4655?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Z2luZ2VyYnJlYWQlMjBjb29raWV8ZW58MHx8MHx8fDA%3D"
+  },
+  {
+    "id": "42",
+    "name": "Sugar Cookie",
+    "type": "Sweet",
+    "price": 250,
+    "rating": 4.2,
+    "reviews": 60,
+    "category": "Pastries",
+    "image": "https://i.pinimg.com/736x/c8/ec/8c/c8ec8c8cf9ee21b37af18fbd5d047825.jpg"
+  },
+  {
+    "id": "43",
+    "name": "Peanut Butter Cookie",
+    "type": "Nutty",
+    "price": 300,
+    "rating": 4.7,
+    "reviews": 90,
+    "category": "Pastries",
+    "image": "https://images.unsplash.com/photo-1729232220903-d2465f0338b0?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fHBlYW51dCUyMGJ1dHRlciUyMGNvb2tpZXd8ZW58MHx8MHx8fDA%3D"
+  },
+  {
+    "id": "44",
+    "name": "White Chocolate Cookie",
+    "type": "Creamy",
+    "price": 310,
+    "rating": 4.5,
+    "reviews": 75,
+    "category": "Pastries",
+    "image": "https://i.pinimg.com/736x/99/4f/1a/994f1a264c9cfdd77f5257762caea0ea.jpg"
+  },
+  {
+    "id": "45",
+    "name": "Double Chocolate Cookie",
+    "type": "Rich",
+    "price": 330,
+    "rating": 4.8,
+    "reviews": 100,
+    "category": "Pastries",
+    "image": "https://plus.unsplash.com/premium_photo-1675435646606-e9692fa86bfa?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8ZG91YmxlJTIwY2hvY29sYXRlJTIwY29va2llfGVufDB8fDB8fHww"
+  },
+  {
+    "id": "46",
+    "name": "Mint Chocolate Cookie",
+    "type": "Refreshing",
+    "price": 340,
+    "rating": 4.6,
+    "reviews": 85,
+    "category": "Pastries",
+    "image": "https://i.pinimg.com/736x/ce/3c/6e/ce3c6e79c8314cad54b7281a632d386a.jpg"
+  },
+  {
+    "id": "47",
+    "name": "Coconut Cookie",
+    "type": "Tropical",
+    "price": 290,
+    "rating": 4.4,
+    "reviews": 70,
+    "category": "Pastries",
+    "image": "https://images.unsplash.com/photo-1547983053-4d1cfab04a60?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8Y29jb251dCUyMGNvb2tpZXxlbnwwfHwwfHx8MA%3D%3D"
+  },
+  {
+    "id": "48",
+    "name": "Almond Cookie",
+    "type": "Nutty",
+    "price": 320,
+    "rating": 4.7,
+    "reviews": 95,
+    "category": "Pastries",
+    "image": "https://i.pinimg.com/736x/75/f8/e6/75f8e66adc21fdda16fc7ae50d4a6378.jpg"
+  },
+  {
+    "id": "49",
+    "name": "Raspberry Cookie",
+    "type": "Fruity",
+    "price": 350,
+    "rating": 4.5,
+    "reviews": 80,
+    "category": "Pastries",
+    "image": "https://i.pinimg.com/736x/84/95/a4/8495a45130dae1fbc96067c3c2cfa471.jpg"
+  },
+  {
+    "id": "50",
+    "name": "Lemon Cookie",
+    "type": "Citrus",
+    "price": 280,
+    "rating": 4.6,
+    "reviews": 85,
+    "category": "Pastries",
+    "image": "https://i.pinimg.com/736x/10/62/0d/10620d9f0a3e0d3dcec85e5ce1bb4779.jpg"
+  },
+  {
+    "id": "51",
+    "name": "Caramel Macchiato",
+    "type": "Sweet",
+    "price": 490,
+    "rating": 4.7,
+    "reviews": 100,
+    "category": "Macchiato",
+    "image": "https://i.pinimg.com/736x/35/32/ca/3532ca198f8a6b74e9d11a1890bdf0fe.jpg"
+  },
+  {
+    "id": "52",
+    "name": "Toffee Macchiato",
+    "type": "Sweet",
+    "price": 570,
+    "rating": 4.6,
+    "reviews": 110,
+    "category": "Macchiato",
+    "image": "https://i.pinimg.com/736x/42/c7/50/42c75033d1997e019e34cddfd77c22d6.jpg"
+  },
+  {
+    "id": "53",
+    "name": "Pumpkin Macchiato",
+    "type": "Seasonal",
+    "price": 590,
+    "rating": 4.8,
+    "reviews": 130,
+    "category": "Macchiato",
+    "image": "https://plus.unsplash.com/premium_photo-1694425772830-63f521e212c8?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8UHVtcGtpbiUyME1hY2NoaWF0byUyMGNvZmZlZXxlbnwwfHwwfHx8MA%3D%3D"
+  },
+  {
+    "id": "54",
+    "name": "Double Shot Macchiato",
+    "type": "Bold",
+    "price": 610,
+    "rating": 4.9,
+    "reviews": 115,
+    "category": "Macchiato",
+    "image": "https://i.pinimg.com/736x/54/b6/69/54b669adf2b32d0dd9ed166114c421ee.jpg"
+  },
+  {
+    "id": "55",
+    "name": "Salted Caramel Macchiato",
+    "type": "Salty-Sweet",
+    "price": 620,
+    "rating": 4.8,
+    "reviews": 140,
+    "category": "Macchiato",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWR0elCmlXnSOljYhz_0qbmb6AhPs6O2UGOA&s"
+  },
+  {
+    "id": "56",
+    "name": "Coffee Milkshake",
+    "type": "Thick",
+    "price": 570,
+    "rating": 4.7,
+    "reviews": 140,
+    "category": "Cold Coffee",
+    "image": "https://i.pinimg.com/736x/20/29/ef/2029ef7a62e7b477632b27c2db403bb8.jpg"
+  },
+  {
+    "id": "57",
+    "name": "Nitro Cold Brew",
+    "type": "Smooth",
+    "price": 600,
+    "rating": 4.8,
+    "reviews": 150,
+    "category": "Cold Coffee",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXIRvgs-YmbDNUG3dL9EFJEbsayMDkCPwZGw&s"
+  },
+  {
+    "id": "58",
+    "name": "Vanilla Iced Coffee",
+    "type": "Sweet",
+    "price": 520,
+    "rating": 4.6,
+    "reviews": 125,
+    "category": "Cold Coffee",
+    "image": "https://i.pinimg.com/736x/cd/ef/91/cdef918639470b34d6123c0faa9868b2.jpg"
+  },
+  {
+    "id": "59",
+    "name": "Blended Mocha",
+    "type": "Frappe",
+    "price": 560,
+    "rating": 4.7,
+    "reviews": 135,
+    "category": "Cold Coffee",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWJTUHZ1efBUQQV6EeoZKouemfhjmSOqpgkA&s"
+  },
+  {
+    "id": "60",
+    "name": "Iced Hazelnut Coffee",
+    "type": "Nutty",
+    "price": 540,
+    "rating": 4.8,
+    "reviews": 118,
+    "category": "Cold Coffee",
+    "image": "https://i.pinimg.com/736x/23/a1/c8/23a1c8fc12bd3d222e09a7424a5eb12a.jpg"
+  },
+  {
+    "id": "61",
+    "name": "Spiced Chai Latte",
+    "type": "Warm",
+    "price": 520,
+    "rating": 4.9,
+    "reviews": 180,
+    "category": "Latte",
+    "image": "https://i2.wp.com/www.downshiftology.com/wp-content/uploads/2022/02/Chai-Latte-main-1.jpg"
+  },
+  {
+    "id": "62",
+    "name": "Lavender Latte",
+    "type": "Floral",
+    "price": 530,
+    "rating": 4.7,
+    "reviews": 130,
+    "category": "Latte",
+    "image": "https://i.pinimg.com/736x/51/32/f5/5132f5590d31a94bcf04baf7f2cabdb6.jpg"
+  },
+  {
+    "id": "63",
+    "name": "Oat Milk Latte",
+    "type": "Vegan",
+    "price": 510,
+    "rating": 4.8,
+    "reviews": 125,
+    "category": "Latte",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPb_teHdXRT-5W-0jR8UiCKRZ9LuVy75avCQ&s"
+  },
+  {
+    "id": "64",
+    "name": "French Vanilla Latte",
+    "type": "Sweet",
+    "price": 540,
+    "rating": 4.9,
+    "reviews": 160,
+    "category": "Latte",
+    "image": "https://i.pinimg.com/736x/36/79/38/367938f9213ae2fc3cd4ec3b3f6e8199.jpg"
+  },
+  {
+    "id": "65",
+    "name": "Honey Almond Latte",
+    "type": "Nutty-Sweet",
+    "price": 550,
+    "rating": 4.7,
+    "reviews": 145,
+    "category": "Latte",
+    "image": "https://coffeewithnora.com/wp-content/uploads/2024/02/honey-almond-milk-latte-D75_5416-683x1024.jpg"
+  },
+  {
+    "id": "66",
+    "name": "Red Velvet Cupcake",
+    "type": "Sweet",
+    "price": 270,
+    "rating": 4.8,
+    "reviews": 120,
+    "category": "Pastries",
+    "image": "https://i.pinimg.com/736x/a1/7f/71/a17f71d4b666f8691dd1ab29537d150e.jpg"
+  },
+  {
+    "id": "67",
+    "name": "Peach Danish",
+    "type": "Fruity",
+    "price": 310,
+    "rating": 4.6,
+    "reviews": 100,
+    "category": "Pastries",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8RE_NPSazJC59RTb-TpNFn8aApKRxth3CIg&s"
+  },
+  {
+    "id": "68",
+    "name": "Mini Eclairs",
+    "type": "Creamy",
+    "price": 290,
+    "rating": 4.9,
+    "reviews": 150,
+    "category": "Pastries",
+    "image": "https://rms-media-prod.generalmills.com/c01193d8-123e-414a-ba51-321044c18b71.jpg"
+  },
+  {
+    "id": "69",
+    "name": "Chocolate Muffin",
+    "type": "Rich",
+    "price": 260,
+    "rating": 4.7,
+    "reviews": 135,
+    "category": "Pastries",
+    "image": "https://i.pinimg.com/736x/b0/1e/84/b01e84fbd560cdd1fb36bf7a01cef9e6.jpg"
+  },
+  {
+    "id": "70",
+    "name": "Strawberry Tart",
+    "type": "Fruity",
+    "price": 340,
+    "rating": 4.8,
+    "reviews": 140,
+    "category": "Pastries",
+    "image": "https://www.nordzuckerireland.ie/Files/product-cataloge/recipe_large/strawberry-tarts-ie.jpg"
+  }
+]
