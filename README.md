@@ -1,4 +1,4 @@
-# AI-Powered Coffee Shop — Final Year Project
+# AI-Powered Coffee Shop — Final Year Project(software engineering)
 
 Full-stack AI-powered coffee shop application (mobile app, backend, and AI components).
 
